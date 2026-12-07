@@ -5,21 +5,21 @@
 class Hactl < Formula
   desc "Home Assistant control CLI, built for agentic workflows"
   homepage "https://github.com/hemm-ems/hactl"
-  version "2026.12.5"
+  version "2026.12.6"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/hemm-ems/hactl/releases/download/v2026.12.5/hactl_2026.12.5_darwin_amd64.tar.gz"
-      sha256 "076f3e8659858e543f8a389cb0c9f0741bd3019bd291b58e41fc54622e016594"
+      url "https://github.com/hemm-ems/hactl/releases/download/v2026.12.6/hactl_2026.12.6_darwin_amd64.tar.gz"
+      sha256 "686e2a9f436231b9564cc309518da6e8d56308418ec5f37897947dbaee755024"
 
       define_method(:install) do
         bin.install "hactl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/hemm-ems/hactl/releases/download/v2026.12.5/hactl_2026.12.5_darwin_arm64.tar.gz"
-      sha256 "1029b9c2ef5808c2aab10bc0cdb51b4860c5a91dbfcce40e70370ed0ed65a2b4"
+      url "https://github.com/hemm-ems/hactl/releases/download/v2026.12.6/hactl_2026.12.6_darwin_arm64.tar.gz"
+      sha256 "4fa5cc7d5bd37766989d1a9113a8268de11419dfa4a97b87f8e060e0dcf00dec"
 
       define_method(:install) do
         bin.install "hactl"
@@ -29,15 +29,15 @@ class Hactl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hemm-ems/hactl/releases/download/v2026.12.5/hactl_2026.12.5_linux_amd64.tar.gz"
-      sha256 "a918ad4594a1df47bb612deacce828960f6240d3e2bf8d17b625cef622125a26"
+      url "https://github.com/hemm-ems/hactl/releases/download/v2026.12.6/hactl_2026.12.6_linux_amd64.tar.gz"
+      sha256 "b19f9222f4e7ab2a0c93edb81a42651fd09c06904e5ccdfbfa7369f0546f8cc0"
       define_method(:install) do
         bin.install "hactl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hemm-ems/hactl/releases/download/v2026.12.5/hactl_2026.12.5_linux_arm64.tar.gz"
-      sha256 "6374e3e45a4f5ba35c29d059f990fd31e5bb22cd34ab4ff33569af4bb2a62880"
+      url "https://github.com/hemm-ems/hactl/releases/download/v2026.12.6/hactl_2026.12.6_linux_arm64.tar.gz"
+      sha256 "302ee07afa9f02acd2051bd3b56be5ec67384a547b7d11b8c67cb86653eeacb2"
       define_method(:install) do
         bin.install "hactl"
       end
